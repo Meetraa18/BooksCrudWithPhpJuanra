@@ -1,0 +1,133 @@
+html {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    font-family: "Zalando Sans SemiExpanded", sans-serif;
+    background-color: #F1DEC9;
+}
+
+.header-div, .footer-div {
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #8D7B68;
+    color: white;
+}
+
+.main-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    background-color: white;
+    width: 100%;
+    height: 80%;
+    padding: 20px;
+}
+
+table {
+    width: 70%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+thead tr {
+    background-color: #A4907C;
+    color: #ffffff;
+    text-align: left;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+td {
+    border-bottom: 1px solid #C8B6A6;
+}
+
+a {
+    text-decoration: none;
+    color: #8D7B68;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.svg-icon {
+    width: 32px;
+    height: 32px;
+}
+
+.add-book {
+    margin: auto;
+    gap: 10px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    text-decoration: underline;
+}
+
+.order-div {
+    text-align: center;
+    padding: 20px;
+}
+
+select {
+    padding: 10px 15px;
+    border: 1px solid #C8B6A6;
+    border-radius: 4px;
+    background-color: white;
+    color: #8D7B68;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+}
+
+input[type="submit"], .generar-pdf a {
+    background-color: #A4907C;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+
+}
+
+input[type="submit"]:hover, .generar-pdf a:hover {
+    background-color: #8D7B68;
+}
+
+.paginacion-div, .generar-pdf {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+}
+
+.paginacion-div span, .paginacion-div a {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+

@@ -1,0 +1,74 @@
+html {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    font-family: "Zalando Sans SemiExpanded", sans-serif;
+    background-color: #F1DEC9;
+}
+
+.header-div, .footer-div {
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #8D7B68;
+    color: white;
+}
+
+.footer-div {
+    margin-top: 20px;
+}
+
+
+.book-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+}
+
+.book-form h3 {
+    margin-top: 50px;
+    margin-bottom: -100px;
+}
+
+.book-form form {
+    margin: auto;
+    width: 20%;
+    max-width: 900px;
+    padding: 20px;
+    border: 2px solid #8D7B68;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    background-color: #FFFFFF;
+    height: 400px;
+}
+
+input[type="text"] {
+    margin: 10px;
+    border-radius: 10px;
+    width: 80%;
+    height: 5%;
+}
+
+input[type="submit"], button {
+    background-color: #A4907C;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    margin-top: 15px
+}
